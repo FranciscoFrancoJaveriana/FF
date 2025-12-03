@@ -57,7 +57,7 @@ default_args = {
 }
 
 with DAG(
-    dag_id="etl_example_dag",
+    dag_id="COURSE_etl_example_dag",
     default_args=default_args,
     description="DAG ETL sencillo: lee CSV, filtra mayores de 18 y guarda nuevo CSV",
     schedule_interval="@daily",      # o None si quieres lanzarlo solo manual
