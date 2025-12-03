@@ -64,7 +64,13 @@ Si usaste conda:
 ```bash
 conda deactivate
 ```
-## 8. Recursos adicionales
+## 8. Limpiar entorno (opcional)
+export AIRFLOW_HOME=$(pwd)/.airflow
+export AIRFLOW__CORE__DAGS_FOLDER=$(pwd)/dags
+export AIRFLOW__CORE__LOAD_EXAMPLES=False
+
+
+## 9. Recursos adicionales
 Probar estos dags adicionales: https://colab.research.google.com/drive/18Wf1sWcoKonUr305Qp7b2_JBoTuHTbo1?usp=sharing
 
 ---
